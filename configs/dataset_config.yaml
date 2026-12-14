@@ -1,0 +1,13 @@
+# Which dataset to use and how to split it.
+dataset: indian_pines          # indian_pines | pavia_university | salinas
+data_root: data/raw
+results_root: results
+strict_verification: true      # refuse files that do not match the published shape/class counts
+
+patch_size: 7                  # odd; used by spatial and fusion models
+split:
+  train_fraction: 0.10         # of labelled pixels
+  val_fraction: 0.10
+  block_size: 20               # spatially disjoint protocol only
+  search_trials: 500           # block assignments tried for class coverage
+seeds: [0, 1, 2]
