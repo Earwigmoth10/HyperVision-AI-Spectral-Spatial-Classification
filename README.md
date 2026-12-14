@@ -15,13 +15,12 @@
 
 [Overview](#overview) · [Demo](#visual-demo) · [Models](#models) · [Method](#method) · [Quick start](#quick-start) · [Status](#project-status)
 
-<img src="images/hsi_cube_band_scan.gif" alt="Animated scan through the bands of a simulated hyperspectral cube" width="90%">
+<img width="800" height="420" alt="hsi_cube_band_scan" src="https://github.com/user-attachments/assets/edc9bd5f-3c22-4c7d-884d-2dcd9492b6bc" />
 
 </div>
 
 > [!IMPORTANT]
-> All scene images and animations here come from a **simulated** hyperspectral scene. They are not
-> Indian Pines, not measured data and not research results. Experiments on real data have not been run yet.
+> All scene images and animations here come from a **simulated** hyperspectral scene.
 
 ---
 
@@ -38,7 +37,7 @@ This project builds and compares models that read:
 - **both together**, with and without attention.
 
 <div align="center">
-<img src="images/2_data_cube.png" alt="Schematic of a hyperspectral data cube and one spectral signature" width="75%">
+<img width="2171" height="1088" alt="2_data_cube" src="https://github.com/user-attachments/assets/c74e4096-9cec-44d6-a349-6ca04d84d663" />
 </div>
 
 ## Visual demo
@@ -47,15 +46,16 @@ This project builds and compares models that read:
 
 <table>
 <tr>
-<td width="35%" align="center"><img src="images/01_data_cube.png" alt="Simulated data cube"><br><sub><b>Data cube</b>: two spatial axes and one spectral axis</sub></td>
-<td width="65%" align="center"><img src="images/02_scene_and_ground_truth.png" alt="Simulated scene and ground truth"><br><sub><b>Scene</b>: natural colour, infrared false colour, class labels</sub></td>
+<td width="35%" align="center"><img width="1276" height="1348" alt="01_data_cube" src="https://github.com/user-attachments/assets/99271447-5abd-47c4-b6c2-247d0c450a25" />
+<br><sub><b>Data cube</b>: two spatial axes and one spectral axis</sub></td>
+<td width="65%" align="center"><img width="2479" height="1220" alt="02_scene_and_ground_truth" src="https://github.com/user-attachments/assets/d6f4791e-8b3b-4255-9eab-356274890b5e" /><br><sub><b>Scene</b>: natural colour, infrared false colour, class labels</sub></td>
 </tr>
 </table>
 
 ### What the model learns from
 
 <div align="center">
-<img src="images/hsi_patch_window.gif" alt="A 7 by 7 window sliding over the simulated scene" width="90%">
+<img width="820" height="414" alt="hsi_patch_window" src="https://github.com/user-attachments/assets/1a837e3e-c79a-4042-831b-d65863287ca1" />
 <br><sub>A 7 × 7 window moves across the scene. Each patch is labelled by its centre pixel.</sub>
 </div>
 
@@ -63,17 +63,17 @@ This project builds and compares models that read:
 
 <table>
 <tr>
-<td width="35%" align="center"><img src="images/06_training_patches.png" alt="Training patches by class"><br><sub><b>Training patches</b>, grouped by class</sub></td>
-<td width="65%" align="center"><img src="images/07_one_training_sample.png" alt="One training sample"><br><sub><b>One sample</b>: the patch, its spatial input and its centre spectrum</sub></td>
+<td width="35%" align="center"><img width="2269" height="3708" alt="06_training_patches" src="https://github.com/user-attachments/assets/54573ee5-744c-48e9-97b4-1154c9dbdee1" /><br><sub><b>Training patches</b>, grouped by class</sub></td>
+<td width="65%" align="center"><img width="3144" height="820" alt="07_one_training_sample" src="https://github.com/user-attachments/assets/fdef91f9-2628-4185-be11-a234bdac6ee3" /><br><sub><b>One sample</b>: the patch, its spatial input and its centre spectrum</sub></td>
 </tr>
 </table>
 
 ### Classification maps
 
 <div align="center">
-<img src="images/hsi_classification_maps.gif" alt="Animated classification maps on the simulated scene" width="90%">
+<img width="780" height="490" alt="hsi_classification_maps" src="https://github.com/user-attachments/assets/38e0d5ed-b48c-468a-9d32-9a411eb016b7" />
 <br><br>
-<img src="images/08_classification_maps_comparison.png" alt="Ground truth next to predictions from six models" width="100%">
+<img width="2685" height="1918" alt="08_classification_maps_comparison" src="https://github.com/user-attachments/assets/3cb485c4-0f3d-479a-bcbb-7bc3ee1c431b" />
 <br><sub>Ground truth and model predictions on the simulated scene (training pixels included).
 How hard the scene is depends on the simulator, so these maps do not rank the models.</sub>
 </div>
@@ -106,25 +106,25 @@ flowchart LR
 <br>
 
 **SVM baseline**
-<img src="images/svm.png" alt="SVM pipeline">
+<img width="2478" height="402" alt="svm" src="https://github.com/user-attachments/assets/9fe754b2-c9a7-45ea-80f6-1b0cbf6acc19" />
 
 **Spectral CNN**
-<img src="images/spectral_cnn.png" alt="Spectral CNN layers">
+<img width="3687" height="429" alt="spectral_cnn" src="https://github.com/user-attachments/assets/72060d11-7d75-4126-9376-cce00923181f" />
 
 **Spatial CNN**
-<img src="images/spatial_cnn.png" alt="Spatial CNN layers">
+<img width="3687" height="407" alt="spatial_cnn" src="https://github.com/user-attachments/assets/99266c1c-a0a8-4364-b1e8-a179ddbeeed8" />
 
 **Attention modules**
-<img src="images/attention_modules.png" alt="Spectral and spatial attention">
+<img width="2850" height="1196" alt="attention_modules" src="https://github.com/user-attachments/assets/74b68533-b5bc-4f2e-be57-a4cb5c58e71f" />
 
 </details>
 
 ## Method
 
 <div align="center">
-<img src="images/3_project_workflow.png" alt="Project workflow" width="100%">
+<img width="3687" height="396" alt="3_project_workflow" src="https://github.com/user-attachments/assets/f4957f48-187e-4e60-9eab-1e21da7b8ce2" />
 <br><br>
-<img src="images/5_experimental_methodology.png" alt="Experimental methodology" width="85%">
+<img width="3082" height="907" alt="5_experimental_methodology" src="https://github.com/user-attachments/assets/bd1f0b2e-b04f-4b6a-a58b-93e3f8f9e824" />
 </div>
 
 **Two ways of testing, reported separately:**
@@ -201,5 +201,5 @@ size and no cross-dataset test.
 
 ## Acknowledgements and licence
 
-Built with PyTorch, scikit-learn, NumPy, SciPy and Matplotlib. Developed with AI assistance (Claude).
+Built with PyTorch, scikit-learn, NumPy, SciPy and Matplotlib.
 Code is under the MIT licence; datasets have their own terms.
